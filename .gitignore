@@ -1,0 +1,27 @@
+# Data and intermediate results (never committed)
+data/
+results/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Scala / sbt
+target/
+project/target/
+
+# Secrets and local settings
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
